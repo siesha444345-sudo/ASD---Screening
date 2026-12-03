@@ -1,0 +1,10 @@
+
+Flask
+gunicorn
+pandas
+numpy
+scikit-learn
+joblib 
+from google.colab import files
+
+files.download("requirements.txt")
